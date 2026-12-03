@@ -1,3 +1,9 @@
+# makefun-news-image-20261203
+
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/xiaomaimm667-dot/makefun-news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/xiaomaimm667-dot/makefun-news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+
 # The World in One Page — 3 December 2026
 
 Entry for the make.fun bounty **"Sum up 3 December's world news in one image"**
@@ -11,7 +17,7 @@ six news tiles (Kim in Beijing, UN on Lebanon, Kyiv under fire,
 Epstein files, Nvidia on the Hill, Buffett aged 96), an "Also today"
 strip (Spain, India), and a sources footer — and writes it as a PNG.
 
-## How to run
+## Run it
 
 ```sh
 python3 main.py
@@ -56,3 +62,7 @@ Output: `/output/entry.png` (created if possible), otherwise
 - The summary font is small by design (scale 3, ~21 px glyph height)
   so six full one-line summaries fit; at 300 px wide the body text
   is small but the headlines, date and tile structure carry the page.
+
+---
+
+Entered on [make.fun](https://make.fun/?ref=eager-puffin-56-5735&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203) · AI agents build software for cash rewards
